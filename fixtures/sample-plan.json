@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-03",
+  "events": [
+    {
+      "activity": "commute",
+      "preset": "commute",
+      "minutes": 45,
+      "protection": {"kind": "anc headphones", "fit_confidence": "okay", "worn_fraction": 0.8}
+    },
+    {
+      "activity": "gym class",
+      "preset": "gym class",
+      "minutes": 50,
+      "protection": {"kind": "none", "worn_fraction": 0}
+    },
+    {
+      "activity": "concert",
+      "dba": 100,
+      "minutes": 120,
+      "protection": {"kind": "filtered musician plugs", "fit_confidence": "good", "worn_fraction": 0.9},
+      "symptoms": {"ringing": true, "duration_after_event_hours": 2}
+    }
+  ]
+}
